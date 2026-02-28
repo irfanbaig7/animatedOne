@@ -4,7 +4,7 @@ const Agence = () => {
     <div className='font-[font500]'>
       <div className="mt-[52vh]">
         <h1 className='text-[20vw] text-center uppercase leading-[17vw]'>SEVEN7Y <br />
-          TWO</h1>
+          TWO.</h1>
       </div>
 
       <div className="pl-1/2">
